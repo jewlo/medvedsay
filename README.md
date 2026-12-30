@@ -21,6 +21,10 @@ jgs  /  ``'._-''-_.'``  \
 ```
 
 ## Installation
+One line installation:
+```bash 
+curl -fsSL https://raw.githubusercontent.com/PixelatedHulo/medvedSay/main/install.sh | bash
+```
 
 Clone the repository:
 
