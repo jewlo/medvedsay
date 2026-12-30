@@ -1,35 +1,16 @@
 
 #include <stdio.h>
-#include <stdlib.h>
 #include <string.h>
-
-#define WIDTH 40
 
 int main(int argc, char *argv[])
 {
-    int width = WIDTH;
-    int dead = 0;
-    char *message = NULL;
-
-    // Read arguments
-    for (int i = 1; i < argc; i++)
+    if (argc < 2)
     {
-        if (strcmp(argv[i], "-d") == 0)
-            dead = 1;
-
-        else if (strcmp(argv[i], "-W") == 0 && i + 1 < argc)
-            width = atoi(argv[++i]);
-
-        else
-            message = argv[i];
+        fprintf(stderr, "Usage: medvedSay \"message\"\n");
+        return 1;
     }
 
-    if (!message)
-        return 1;
-
-    if (width < 1)
-        return 1;
-
+    char *message = argv[1];
     int length = strlen(message);
 
     // Top border
@@ -48,7 +29,7 @@ int main(int argc, char *argv[])
     printf("\n");
 
     // Medved
-    printf("Medved\n");
+    printf("    medved\n");
 
     return 0;
 }
