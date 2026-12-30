@@ -1,22 +1,53 @@
 # medvedSay
 
-A simple `cowsay`-inspired command-line program written in C, featuring **Medved** instead of a cow.
+A lightweight, minimal cowsay-inspired command-line utility written in C. Instead of a cow, medvedSay displays a custom ASCII bear alongside your message.
+
+## Example
+
+```text
+ __________________
+< respect moment >
+ ------------------
+    .--.              .--.
+   : (\ ". _......_ ." /) :
+    '.    `        `    .'
+     /'   _        _   `\
+    /     0}      {0     \
+   |       /      \       |
+   |     /'        `\     |
+    \   | .  .==.  . |   /
+     '._ \.' \__/ './ _.'
+jgs  /  ``'._-''-_.'``  \
+```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/jewlo/medvedSay.git
+cd medvedSay
+```
+
+Run the installation script:
+
+```bash
+chmod +x install.sh
+./install.sh
+```
 
 ## Usage
 
 ```bash
-gcc medvedSay.c -o medvedSay
-./medvedSay "Hello World"
+medvedSay "respect moment"
 ```
 
-## Options
+## Requirements
 
-| Option | Description |
-|---|---|
-| `-W` | Set message width |
+- Linux
+- GCC or another compatible C compiler
+- Bash
 
-## Example
+## License
 
-```bash
-./medvedSay "Hello World"
-```
+MIT
