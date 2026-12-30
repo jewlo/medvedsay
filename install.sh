@@ -1,6 +1,6 @@
 
 #!/bin/bash
-
+#Simple install script for Medved Say
 set -e
 
 echo "Installing medvedSay..."
@@ -29,4 +29,5 @@ if [[ ":$PATH:" != *":$HOME/.local/bin:"* ]]; then
 fi
 
 echo "Run medvedSay from anywhere using:"
-echo 'medvedSay "Hello World"'
+echo 'medvedSay "Respect ++"'
+#Blyat
