@@ -47,6 +47,7 @@ medvedSay "respect moment"
 - Linux
 - GCC or another compatible C compiler
 - Bash
+- Brain
 
 ## License
 
